@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "5d6b26789bd2899d",
+        "id": "da3bb0bcad2063fc",
         "type": "tabs",
         "children": [
           {
-            "id": "9a8ae49249c14a1d",
+            "id": "25333f89307d6478",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MobileAIModel/1.大模型概念介绍.md",
+                "file": "Rust/1. Rust简介.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -158,7 +158,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "MobileAIModel/1.大模型概念介绍.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -167,12 +166,12 @@
               "title": "大纲"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -185,15 +184,25 @@
       "bases:新建数据库": false
     }
   },
-  "active": "9a8ae49249c14a1d",
+  "active": "25333f89307d6478",
   "lastOpenFiles": [
+    "Rust/2. Rust高级特性.md",
+    "Rust/1. Rust简介.md",
+    "pics/trpl04-07.svg",
+    "pics/trpl04-06.svg",
+    "pics/trpl04-01.svg",
+    "file:/Users/cc/WorkBuddy AI/spaces/2026_12_02_22-22-30/ai-bootcamp-book/00-学习路线与环境准备.md",
+    "1. Nginx.md",
+    "README.md",
+    "未命名.base",
+    "未命名 1.base",
+    "Rust",
     "全栈简介.md",
     "2. Docker.md",
     "3.Kubernetes.md",
     "Fe/1. HTML与CSS.md",
     "Fe/README.md",
     "Fe/3.React.md",
-    "1. Nginx.md",
     "Fe/4. Node.js.md",
     "Fe/2. JavaScript和TypeScript.md",
     "pics/Pasted image 20261102210108.png",
@@ -216,16 +225,9 @@
     "MobileAIModel/6.TensorFlow Lite.md.sb-cd60c918-KHFeDn",
     "未命名 4.base",
     "未命名 3.base",
-    "2026-09-06.md",
     "未命名 2.canvas",
-    "MobileAIModel/1.大模型概念介绍.md",
     "未命名 2.base",
-    "未命名 1.base",
     "未命名 1.canvas",
-    "MobileAIModel/9.Transformer架构.md",
-    "MobileAIModel/8.NLP自然语言.md",
-    "MobileAIModel/AIAgent/docs/1/03-第三章-大语言模型基础.md",
-    "未命名.canvas",
-    "未命名.base"
+    "未命名.canvas"
   ]
 }
